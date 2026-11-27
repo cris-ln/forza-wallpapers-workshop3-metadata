@@ -1,0 +1,26 @@
+{
+  "name": "Coleccionista de Racing",
+  "symbol": "FWREWARD",
+  "description": "Reconocimiento otorgado por alcanzar cinco publicaciones en la galería Forza Wallpapers.",
+  "image": "https://raw.githubusercontent.com/cris-ln/forza-wallpapers-workshop3-metadata/main/reconocimiento.png",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    {
+      "trait_type": "Publicaciones",
+      "value": 5
+    },
+    {
+      "trait_type": "Hito",
+      "value": "Oro"
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/cris-ln/forza-wallpapers-workshop3-metadata/main/reconocimiento.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
